@@ -1,17 +1,14 @@
-Front Runner 26 website - VERSION 1.5 pages (GitHub Pages: psdm77r7fn-lgtm.github.io/Front-Runner-26/)
-- index.html: "Version 1.5"; Music added to the modes; Town Classics no longer marked beta; "New in version 1.5":
-  the soundtrack and Front Runner Radio, Game Center leaderboards, slow-motion town wins, the mid-season break,
-  career trials (rivals qualify too), familiar rivals, realistic finishes, record photo and the new look.
-  The 1.4 list is kept underneath.
-- support.html: questions on the Game Center leaderboards (and why times show hours), where Season mode went,
-  the mid-season break, the music and lock-screen controls; the Town Classics "Beta" note removed.
-- privacy.html: effective 25 November 2026. NEW Game Center section: if the player is signed in to Game Center,
-  their fastest 1500m times go to Apple's Game Center leaderboards (Apple's privacy policy applies). The app
-  still collects nothing itself.
+Front Runner 26 website - VERSION 1.6 pages (GitHub Pages: psdm77r7fn-lgtm.github.io/Front-Runner-26/)
+- index.html: "Version 1.6"; Master Duel added to the modes; Quick race over 1500m or 800m; four towns (Iten added);
+  fourteen songs; a "New in version 1.6" list (Master Duel, Iten, 800m quick race, race day atmosphere, camera views,
+  finish reactions, two new songs, the cleaner screen). The 1.5 and 1.4 lists are kept underneath.
+- support.html: new questions on Master Duel, its records and "how close", whether duel times count, Iten, the race
+  panel only showing in races, and the camera shots. Town Classics and the mid-season break now list four towns.
+- privacy.html: effective 29 November 2026. Only change: Master Duel results added to the list of things saved on
+  your device. Still nothing is collected; Game Center is unchanged.
 - style.css: unchanged
 
 WHEN TO UPLOAD
-- privacy.html: BEFORE submitting 1.5 for review. The app now uses Game Center, so the policy must say so
-  when Apple reviews it.
-- index.html and support.html: once 1.5 is live on the App Store.
+- privacy.html: before submitting 1.6 for review (safe to upload now: it only adds one item that stays on the device).
+- index.html and support.html: once 1.6 is live on the App Store.
 Upload into the repository root, replacing the old files. Keep the older folders as they are.
